@@ -1,0 +1,28 @@
+{
+  "name": "business-opportunity-evaluator",
+  "version": "1.0.0",
+  "description": "An agent team to evaluate business opportunities from market, competitive, and financial angles",
+  "main": "team-orchestrator.js",
+  "scripts": {
+    "evaluate": "node evaluate.js",
+    "start": "node evaluate.js",
+    "parallel": "node parallel_example.js",
+    "test-parallel": "node parallel_test.js",
+    "individual-demo": "node individual_demo.js",
+    "ai-customer-service": "node ai_customer_service_evaluation.js",
+    "talk-to-researcher": "node -e \"const IndividualAgents = require('./individual_agents'); const agents = new IndividualAgents(); agents.talkToResearcher(process.argv[2] || 'Analyze the market size and trends', process.argv[3] || 'general business opportunity').then(r => console.log(r.response));\""
+  },
+  "dependencies": {
+    "openai": "^4.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "keywords": [
+    "ai-agents",
+    "business-analysis",
+    "market-research",
+    "competitive-analysis",
+    "financial-modeling"
+  ],
+  "author": "Business Opportunity Evaluator Team",
+  "license": "MIT"
+}
